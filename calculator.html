@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calorie & Nutrition Calculator</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="icon" type="image/x-icon" href="/assets/images/favicon.ico">
+</head>
+<body>
+    <!-- Header with Navigation -->
+    <header>
+        <nav>
+            <ul id="nav-list">
+                <li>
+                    <a href="index.html" id="logo-text">GreenBite</a> <!-- Text-based Logo -->
+                </li>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="recipes.html">Healthy Recipes</a></li>
+                <li><a href="calculator.html">Calorie Calculator</a></li>
+                <li><a href="workout.html">Workout Generator</a></li>
+                <li><a href="mindfulness.html">Mindfulness</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <!-- Hamburger Menu Icon -->
+            <div id="hamburger-icon" onclick="toggleMenu()" style="color: black;">
+                &#9776; <!-- Three horizontal lines (hamburger) -->
+            </div>
+        </nav>
+    </header>
+
+    <section id="calculator">
+        <h2>Daily Calorie Needs</h2>
+
+        <!-- Calculator Form -->
+        <form id="calculator-form">
+            <label for="weight">Weight (kg)</label>
+            <input type="number" id="weight" placeholder="Enter your weight" required>
+
+            <label for="height">Height (cm)</label>
+            <input type="number" id="height" placeholder="Enter your height" required>
+
+            <label for="age">Age</label>
+            <input type="number" id="age" placeholder="Enter your age" required>
+
+            <label for="gender">Gender</label>
+            <select id="gender">
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+            </select>
+
+            <label for="activity-level">Activity Level</label>
+            <select id="activity-level">
+                <option value="1.2">Sedentary</option>
+                <option value="1.375">Lightly Active</option>
+                <option value="1.55">Moderately Active</option>
+                <option value="1.725">Very Active</option>
+                <option value="1.9">Super Active</option>
+            </select>
+
+            <button type="submit">Calculate Calories</button>
+        </form>
+
+        <!-- Results Section -->
+        <div id="results">
+            <h3>Results</h3>
+            <p id="bmr-result"></p>
+            <p id="tdee-result"></p>
+            <p id="macros-result"></p>
+
+            <!-- Progress Bars for Macronutrients -->
+            <div id="macros-progress">
+                <div>
+                    <label>Carbs (g)</label>
+                    <div class="progress-bar" id="carbs-bar"></div>
+                </div>
+                <div>
+                    <label>Protein (g)</label>
+                    <div class="progress-bar" id="protein-bar"></div>
+                </div>
+                <div>
+                    <label>Fat (g)</label>
+                    <div class="progress-bar" id="fat-bar"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>Subscribe to our Newsletter</p>
+        <form id="subscribe-form">
+            <input type="email" id="email" placeholder="Enter your email" required>
+            <button type="submit">Subscribe</button>
+        </form>
+    </footer>
+
+    <script src="/scripts/calculator.js"></script>
+</body>
+</html>

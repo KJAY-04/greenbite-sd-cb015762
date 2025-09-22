@@ -1,0 +1,937 @@
+@font-face {
+    font-family: 'CustomFont1';
+    src: url(/fonts/JosefinSans-VariableFont_wght.ttf);
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'CustomFont2';
+    src: url(/fonts/Overpass-VariableFont_wght.ttf);
+    font-weight: normal;
+    font-style: normal;
+}
+
+/* Reset margin and padding for body and html */
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    overflow-x: hidden; /* Prevent horizontal scrolling */
+    font-family: 'CustomFont1', sans-serif; /* Apply the custom font globally */
+}
+
+/* Background video */
+.video-background {
+    position: fixed; /* Fix the video to the background */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1; /* Send video behind other content */
+    overflow: hidden;
+}
+
+#background-video {
+    object-fit: cover; /* Ensure the video covers the entire background */
+    width: 100%;
+    height: 100%;
+}
+
+header {
+    background-color: #41d349;
+    padding: 10px;
+    color: white;
+    text-align: center;
+    position: relative;
+}
+
+/* Style for the text-based logo */
+#logo-text {
+    font-family: 'CustomFont1', sans-serif; /* Use the same font as your website */
+    font-size: 1.5rem;  /* Adjust size as needed */
+    font-weight: bold;  /* Make the text bold */
+    color: #ffffff; /* Light green color for the text */
+    text-decoration: none; /* Remove underline */
+    letter-spacing: 2px; /* Slight space between letters */
+    display: inline-block;
+}
+
+/* Add a hover effect to the text logo */
+#logo-text:hover {
+    color: #e6dc1d; /* Change color to yellow when hovered */
+    transform: scale(1.1); /* Slight zoom effect on hover */
+    transition: all 0.3s ease; /* Smooth transition */
+}
+
+/* Hamburger Menu Icon (mobile only) */
+#hamburger-icon {
+    display: none;
+    font-size: 2rem;
+    color: white;
+    cursor: pointer;
+    position: absolute;
+    top: 20px;
+    right: 20px;
+}
+
+/* Style for the navigation links */
+#nav-list {
+    list-style-type: none;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+#nav-list li {
+    margin: 0;
+}
+
+#nav-list li a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+}
+
+/* Hover effect for nav links */
+#nav-list li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease, transform 0.2s ease;
+}
+
+#nav-list li a:hover {
+    color: #e7dd1f;
+    transform: scale(1.1);
+}
+
+header nav ul {
+    list-style-type: none;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+header nav ul li {
+    margin: 0;
+}
+
+header nav ul li a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+}
+
+section,div {
+    padding: 0;
+    text-align: center;
+    margin: 0;
+}
+
+/* Hover effect for nav links */
+header nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease, transform 0.2s ease;
+}
+
+header nav ul li a:hover {
+    color: #e7dd1f; /* soft green on hover */
+    transform: scale(1.1); /* slight zoom effect */
+}
+
+/* Slogan container */
+#slogan-container {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 60px; /* Adjust height based on your content height */
+}
+
+/* Slogan text styles */
+.slogan {
+    font-family: 'CustomFont1', sans-serif;
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #ffffff;
+    opacity: 0; /* Initially hidden */
+    position: absolute; /* Stack the slogans on top of each other */
+    transition: opacity 1s ease-in-out; /* Smooth transition for opacity */
+}
+
+#hero {
+    margin-top: 100px;
+}
+
+#health-tips {
+    text-align: center;
+    margin-top: 200px;
+    margin-bottom: 50px; /* Adds space between the health tip and the footer */
+}
+
+/* Health Tip text styling */
+#daily-tip {
+    font-size: 1.5rem;
+    color: rgb(36, 36, 36); /* White text for readability */
+}
+
+.text-box {
+    background-color: rgba(0, 0, 0, 0.5); /* Semi-transparent black background */
+    padding: 40px;
+    border-radius: 10px; /* Rounded corners */
+    max-width: 40%; /* Ensure the box doesn't stretch too far */
+    margin: 0 auto; /* Center the box horizontally */
+    text-align: center;
+}
+
+.text-box2 {
+    background-color: rgba(255, 255, 255, 0.829); /* Semi-transparent black background */
+    padding: 40px;
+    border-radius: 10px; /* Rounded corners */
+    max-width: 50%; /* Ensure the box doesn't stretch too far */
+    margin: 0 auto; /* Center the box horizontally */
+    text-align: center;
+}
+
+.text-box2 h2 {
+    font-size: 2rem; /* Adjusted size for the heading */
+    font-weight: bold;
+    color: #36b03c; /* Dark text for the heading */
+    margin-bottom: 15px; /* Adds space below the heading */
+}
+
+/* Button hover */
+button {
+    padding: 12px;
+    font-size: 1rem;
+    background-color: #41d349;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #d0c200; /* darker green */
+    transform: scale(1.05);
+}
+
+footer {
+    background-color: #41d349;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    position:relative;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+footer form {
+    display: flex;
+    justify-content: center;   /* Center the form's children (input & button) horizontally */
+    align-items: center;       /* Center the form's children vertically */
+    gap: 10px;                 /* Add space between the input field and button */
+}
+
+footer form input {
+    padding: 10px;
+    margin: 5px;
+    border-radius: 5px; /* Rounded corners */
+    border: none; /* Remove border */
+}
+
+footer form button {
+    padding: 10px;
+    background-color: #e6dc1d;
+    color: white;
+    border: none;
+    cursor: pointer;
+    max-width: 100px;
+}
+
+/* Container for the search bar and category dropdown */
+.search-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px; /* Space between the input field and dropdown */
+    margin-bottom: 30px; /* Adds some space below the search section */
+}
+
+/* Style for the search bar */
+#search {
+    padding: 10px;
+    font-size: 1rem;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    width: 300px; /* Adjust the width of the search bar */
+}
+
+/* Style for the category dropdown */
+#category-select {
+    padding: 10px;
+    font-size: 1rem;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    background-color: white;
+    cursor: pointer;
+}
+
+#recipes {
+    text-align: center;
+    margin-top: 40px;
+    margin-bottom: 40px; /* Adds space below the recipes section */
+}
+
+/* Recipe Card Styling */
+.recipe-card {
+    background-color: rgba(255, 255, 255, 0.9); /* Light background for each card */
+    border: 1px solid #ddd; /* Light border around each card */
+    padding: 20px;
+    margin: 20px auto; /* Adds space between each card */
+    width: 100%; /* Controls the width of the cards */
+    max-width: 600px; /* Prevents the card from stretching too wide */
+    border-radius: 10px; /* Rounded corners */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Adds a subtle shadow for depth */
+    transition: transform 0.3s ease-in-out; /* Adds a smooth transition effect */
+}
+
+/* Recipe Card Image Styling */
+.recipe-card img {
+    width: 100%;
+    height: 200px; /* Set the height of the image */
+    object-fit: cover; /* Crop the image from top and bottom */
+    border-radius: 8px;
+}
+
+/* Recipe Card Heading Styling */
+.recipe-card h3 {
+    font-size: 1.8rem; /* Larger font for the recipe title */
+    color: #41d349; /* Green color for the recipe title */
+    margin-top: 10px; /* Adds space between the image and the title */
+}
+
+/* Recipe Card Description Styling */
+.recipe-card p {
+    font-size: 1rem;
+    color: #333; /* Dark text for readability */
+    margin-top: 10px; /* Adds space between the title and description */
+}
+
+/* Modal Styles */
+.modal {
+    display: none;  /* Hidden by default */
+    position: fixed;
+    z-index: 1000;  /* On top */
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);  /* Dark background */
+    justify-content: center;
+    align-items: center; /* Vertically center modal content */
+}
+
+.modal-content {
+    background-color: #fff;
+    margin: 10% auto;
+    padding: 20px;
+    border-radius: 10px;
+    width: 80%;
+    max-width: 600px;
+    text-align: left;  /* Align the text to the left */
+}
+
+.close-btn {
+    font-size: 30px;
+    color: #000;
+    cursor: pointer;
+    position: absolute;
+    top: 10px;
+    right: 20px;
+}
+
+/* Styling for the nutrition table */
+#recipe-nutrition {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+#recipe-nutrition th, #recipe-nutrition td {
+    padding: 8px;
+    text-align: left;
+    border: 1px solid #ddd;
+}
+
+/* Styling for the nutrition table */
+.nutrition-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.nutrition-table th, .nutrition-table td {
+    padding: 8px;
+    text-align: left;
+    border: 1px solid #ddd;
+}
+
+.nutrition-table th {
+    background-color: #41d349;  /* Green background for the table header */
+    color: white;
+}
+
+/* Styling for ingredients and steps */
+.recipe-ingredients,
+.recipe-steps {
+    margin-left: 20px;
+}
+
+.recipe-ingredients li,
+.recipe-steps li {
+    margin-bottom: 5px;
+}
+
+.recipe-name {
+    font-size: 2rem;
+    color: #41d349;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+@media screen and (max-width: 600px) {
+    header nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+/* Recipe Card Hover Effect */
+.recipe-card:hover {
+    transform: translateY(-5px); /* Moves the card up slightly on hover */
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2); /* Increases the shadow on hover */
+}
+
+/* Calculator Form */
+#calculator {
+    padding: 40px 20px;
+    background-color: white;
+    margin: 20px auto;
+    max-width: 600px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+#calculator h2 {
+    font-size: 2rem;
+    color: #41d349; /* Green color */
+    margin-bottom: 20px;
+}
+
+#calculator-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#calculator-form input, 
+#calculator-form select {
+    padding: 10px;
+    font-size: 1rem;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    width: 100%;
+    box-sizing: border-box; /* Ensures padding/border are included in width */
+    margin-bottom: 10px 0;
+}
+
+#weight {
+    margin-right: 20px;
+}
+
+/* Results Section */
+#results {
+    margin-top: 40px;
+}
+
+#results h3 {
+    font-size: 1.5rem;
+    color: #333;
+}
+
+#results p {
+    font-size: 1.2rem;
+    margin: 10px 0;
+}
+
+#macros-progress {
+    margin-top: 20px;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 20px;
+    background-color: #e0e0e0;
+    border-radius: 10px;
+    margin-top: 10px;
+    position: relative;
+    margin-bottom: 10px;
+}
+
+.progress-bar > div {
+    height: 100%;
+    border-radius: 10px;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.progress-bar-label {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    color: white;
+    font-weight: bold;
+}
+
+/* Workout Section */
+#workout {
+    padding: 40px 20px;
+    background-color: white;
+    margin: 20px auto;
+    max-width: 600px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    position: relative; /* Ensuring proper alignment of the content */
+}
+
+/* Form Elements */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+form select,
+form button {
+    padding: 10px;
+    font-size: 1rem;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    width: 100%;
+}
+
+/* Display Workout Plan */
+#workout-plan {
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    max-width: 500px;
+    margin: 0 auto;
+    margin-left: 10px;
+}
+
+#workout-plan ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+#workout-plan ul li {
+    font-size: 1.2rem;
+    margin: 5px 0;
+}
+
+/* Timer inside each exercise box */
+.exercise-timer {
+    font-size: 1.5rem;
+    margin-top: 10px;
+    color: #e6dc1d; /* Yellow color */
+    font-weight: bold;
+}
+
+/* Styling for the exercise list container (the workout cards inside) */
+#exercise-list {
+    display: flex;
+    flex-direction: column;  /* Align items vertically */
+    gap: 20px;  /* Space between each exercise card */
+}
+
+/* Next Exercise Styling */
+#next-exercise {
+    font-size: 1.5rem;
+    margin-top: 20px;
+    color: #ff9900; /* Use yellow for emphasis */
+    text-align: center;
+}
+
+/* Workout Card Styling */
+.workout-card {
+    background-color: rgba(255, 255, 255, 0.9); /* Light background for each card */
+    border: 1px solid #ddd; /* Light border around each card */
+    padding: 20px;
+    margin: 20px auto; /* Adds space between each card */
+    width: 100%; /* Controls the width of the cards */
+    max-width: 600px; /* Prevents the card from stretching too wide */
+    border-radius: 10px; /* Rounded corners */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Adds a subtle shadow for depth */
+    transition: transform 0.3s ease-in-out; /* Adds a smooth transition effect */
+    text-align: center; /* Center the text in the card */
+}
+
+/* Workout Card Heading Styling */
+.workout-card h4 {
+    font-size: 1.8rem; /* Larger font for the workout title */
+    color: #41d349; /* Green color for the Workout title */
+    margin-top: 10px; /* Adds space between the image and the title */
+}
+
+/* Workout Card Description Styling */
+.workout-card p {
+    font-size: 1rem;
+    color: #333; /* Dark text for readability */
+    margin-top: 10px; /* Adds space between the title and description */
+}
+
+.workout-card:hover {
+    transform: translateY(-5px); /* Moves the card up slightly on hover */
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2); /* Increases the shadow on hover */
+}
+
+/* Start Exercise Button Styling */
+.workout-card button {
+    padding: 12px 20px;
+    font-size: 1rem;
+    background-color: #ec4141; /* Red color for start button */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.workout-card button:hover {
+    background-color: #d91313; /* Hover effect */
+    transform: scale(1.05); /* Slight zoom effect */
+}
+
+/* Base styles for mindfulness page */
+#mindfulness {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #f7f7f7;
+    margin: 0 auto;
+    max-width: 600px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+#mindfulness h2 {
+    color: #41d349; /* Green color */
+    font-size: 2rem;
+}
+
+#breathing-animation {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+#breath-in-out {
+    font-size: 1.5rem;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+#breath-circle {
+    width: 100px;
+    height: 100px;
+    background-color: #238929;
+    border-radius: 50%;
+    margin-bottom: 20px;
+    animation: inhale-exhale 10s infinite;
+    transition: transform 0.5s ease;
+}
+
+/* Animation for inhale and exhale */
+@keyframes inhale-exhale {
+    0%, 100% {
+        transform: scale(1); /* Small circle at inhale */
+    }
+    50% {
+        transform: scale(1.5); /* Large circle at exhale */
+    }
+}
+
+/* Timer and Sound Controls */
+#controls {
+    margin: 20px 0;
+}
+
+#session-time {
+    padding: 10px;
+    font-size: 1.2rem;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    margin-bottom: 20px;
+}
+
+#start-stop-btn {
+    padding: 12px 20px;
+    background-color: #ec4141;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#start-stop-btn:hover {
+    background-color: #d91313; /* darker red */
+}
+
+#timer {
+    font-size: 2rem;
+    margin-top: 20px;
+    color: #41d349;
+}
+
+#sound-options {
+    margin-top: 30px;
+}
+
+#sound-options button {
+    padding: 10px 20px;
+    margin: 5px;
+    background-color: #41d349;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#sound-options button:hover {
+    background-color: #d0c200; /* Hover effect */
+}
+
+/* Contact Form Specific Styles */
+#contact {
+    padding: 40px 20px;
+    background-color: #f7f7f7;
+    max-width: 600px;
+    margin: 0 auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+#contact h2 {
+    color: #41d349;
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+#contact form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#contact form label {
+    font-size: 1rem;
+    color: #333;
+}
+
+#contact form input, 
+#contact form textarea {
+    padding: 10px;
+    font-size: 1rem;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+    width: 100%;
+}
+
+#contact form button {
+    padding: 12px;
+    font-size: 1rem;
+    background-color: #41d349;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#contact form button:hover {
+    background-color: #d0c200; /* Hover effect */
+}
+
+#confirmation-message {
+    margin-top: 20px;
+    color: green;
+    font-size: 1.2rem;
+}
+
+/* Map Container */
+#map-container {
+    margin-top: 40px;
+    text-align: center;
+}
+
+/* FAQ Section Styling */
+#faq {
+    margin-top: 40px;
+    padding-top: 20px;
+    padding-left: 500px;
+    padding-right: 500px;
+    background-color: #f7f7f7;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: left;
+}
+
+#faq h3 {
+    color: #41d349;
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+}
+
+/* FAQ Question Styling */
+.faq-item {
+    margin-bottom: 10px;
+}
+
+.faq-question {
+    background-color: #41d349;
+    color: white;
+    padding: 12px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 5px;
+    width: 100%;
+    text-align: left;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.faq-question:hover {
+    background-color: #36a63c; /* Slightly darker green on hover */
+}
+
+/* FAQ Answer Styling (hidden by default) */
+.faq-answer {
+    display: none;
+    padding: 10px;
+    background-color: #e1f7e1;  /* Light green background for answers */
+    border-radius: 5px;
+    margin-top: 5px;
+}
+
+/* For small screens, reduce the padding and font size */
+@media screen and (max-width: 768px) {
+    #faq h3 {
+        font-size: 1.5rem;
+    }
+    
+    .faq-question {
+        font-size: 0.9rem;
+    }
+}
+
+/* -------------------- Start of Media Queries for Responsiveness -------------------- */
+
+/* For tablets (max-width: 768px) */
+@media screen and (max-width: 768px) {
+    header {
+        background-color: transparent; /* Make header background transparent */
+        margin-top: 0;         /* Remove any top margin */
+        padding-top: 0;        /* Remove any top padding */
+        position: relative;    /* (optional, for fine-tuning) */
+        top: -20px;            /* Move header up by 10px, adjust as needed */
+        width: 100vw;
+        left: -10px;
+        right: 0;
+    }
+
+    /* Hide the navigation links by default on mobile */
+    #nav-list {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        padding: 10px;
+        background-color: #41d349;
+    }
+
+    /* Show the hamburger menu icon on mobile */
+    #hamburger-icon {
+        display: block;
+    }
+
+    /* Show navigation links when the hamburger is clicked */
+    #nav-list.show {
+        display: flex;
+    }
+
+    /* Style for the nav items when they are displayed */
+    #nav-list li {
+        margin: 10px 0;
+        text-align: center;
+    }
+
+    #nav-list li a {
+        font-size: 1.2rem;
+    }
+
+    header nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    /* Adjust font sizes for headings and slogans */
+    #hero h1 {
+        font-size: 2rem; /* Smaller text size on tablets */
+    }
+
+    /* Make the slogans smaller */
+    .slogan {
+        font-size: 1.5rem; /* Adjust the font size of slogans */
+    }
+
+    /* Adjust recipe card layout */
+    .recipe-card {
+        width: calc(50% - 20px); /* 2 cards per row on tablets */
+    }
+
+    footer {
+        padding: 15px;
+    }
+
+    footer input, footer button {
+        width: 100%; /* Full-width input fields on mobile */
+    }
+
+    #faq h3 {
+        font-size: 1.5rem;
+    }
+    
+    .faq-question {
+        font-size: 0.9rem;
+    }
+
+    /* Map Container */
+    #map-container {
+        margin-top: 40px;
+        text-align: center;
+}
+}
+
+/* -------------------- End of Media Queries for Responsiveness -------------------- */

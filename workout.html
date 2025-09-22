@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workout Generator</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="icon" type="image/x-icon" href="/assets/images/favicon.ico">
+</head>
+<body>
+    <!-- Header with Navigation -->
+    <header>
+        <nav>
+            <ul id="nav-list">
+                <li>
+                    <a href="index.html" id="logo-text">GreenBite</a> <!-- Text-based Logo -->
+                </li>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="recipes.html">Healthy Recipes</a></li>
+                <li><a href="calculator.html">Calorie Calculator</a></li>
+                <li><a href="workout.html">Workout Generator</a></li>
+                <li><a href="mindfulness.html">Mindfulness</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <!-- Hamburger Menu Icon -->
+            <div id="hamburger-icon" onclick="toggleMenu()" style="color: black;">
+                &#9776; <!-- Three horizontal lines (hamburger) -->
+            </div>
+        </nav>
+    </header>
+
+    <section id="workout">
+        <h2 sty>Workout Generator</h2>
+
+        <!-- Workout form for user input -->
+        <form id="workout-form">
+            <label for="body-part">Choose Body Part:</label>
+            <select id="body-part">
+                <option value="arms">Arms</option>
+                <option value="legs">Legs</option>
+                <option value="full-body">Full Body</option>
+            </select>
+
+            <label for="equipment">Choose Equipment:</label>
+            <select id="equipment">
+                <option value="none">None</option>
+                <option value="dumbbells">Dumbbells</option>
+                <option value="resistance-bands">Resistance Bands</option>
+                <option value="barbells">Barbells</option> <!-- Added Barbells -->
+            </select>
+
+            <button type="submit">Generate Workout</button>
+        </form>
+
+        <!-- Display the workout plan -->
+        <div id="workout-plan">
+            <div id="exercise-list"></div> <!-- Container for dynamic workout cards -->
+        </div>
+
+    </section>
+
+    <footer>
+        <p>Subscribe to our Newsletter</p>
+        <form id="subscribe-form">
+            <input type="email" id="email" placeholder="Enter your email" required>
+            <button type="submit">Subscribe</button>
+        </form>
+    </footer>
+
+    <script src="/scripts/workout.js"></script>
+</body>
+</html>

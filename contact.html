@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact & Feedback</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="icon" type="image/x-icon" href="/assets/images/favicon.ico">
+</head>
+<body>
+    <!-- Header with Navigation -->
+    <header>
+        <nav>
+            <ul id="nav-list">
+                <li>
+                    <a href="index.html" id="logo-text">GreenBite</a> <!-- Text-based Logo -->
+                </li>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="recipes.html">Healthy Recipes</a></li>
+                <li><a href="calculator.html">Calorie Calculator</a></li>
+                <li><a href="workout.html">Workout Generator</a></li>
+                <li><a href="mindfulness.html">Mindfulness</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <!-- Hamburger Menu Icon -->
+            <div id="hamburger-icon" onclick="toggleMenu()" style="color: black;">
+                &#9776; <!-- Three horizontal lines (hamburger) -->
+            </div>
+        </nav>
+    </header>
+
+    <section id="contact">
+        <h2>Contact & Feedback</h2>
+        <p>We would love to hear from you! Please fill out the form below to provide your feedback or contact us.</p>
+        
+        <form id="contact-form">
+            <label for="name">Your Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Your Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="message">Your Message:</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+
+            <button type="submit">Submit Feedback</button>
+        </form>
+
+        <div id="confirmation-message" style="display:none;">
+            <p>Thank you for your feedback!</p>
+        </div>
+
+        <div id="map-container">
+            <h3>Our Location</h3>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2837.215350650361!2d-122.40581218410261!3d37.79415637975654!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8085808b1fcaa265%3A0x36e8d6b8d2f2a7e9!2sGreenBite!5e0!3m2!1sen!2sus!4v1632321142599!5m2!1sen!2sus" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq">
+        <h3>Frequently Asked Questions</h3>
+
+        <div class="faq-item">
+            <button class="faq-question" onclick="toggleAnswer(1)">What is GreenBite?</button>
+            <div class="faq-answer" id="answer-1">
+                <p>GreenBite is a platform focused on providing healthy recipes, fitness plans, and mindfulness exercises.</p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question" onclick="toggleAnswer(2)">How can I calculate my daily calorie intake?</button>
+            <div class="faq-answer" id="answer-2">
+                <p>You can use the Calorie Calculator on our website to estimate your daily calorie intake based on your age, gender, and activity level.</p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question" onclick="toggleAnswer(3)">Can I customize the workout plans?</button>
+            <div class="faq-answer" id="answer-3">
+                <p>Yes! Our Workout Generator allows you to customize the plan based on your body part and available equipment.</p>
+            </div>
+        </div>
+    </section>
+
+
+    <footer>
+        <p>Subscribe to our Newsletter</p>
+        <form id="subscribe-form">
+            <input type="email" id="email" placeholder="Enter your email" required>
+            <button type="submit">Subscribe</button>
+        </form>
+    </footer>
+
+    <script src="/scripts/contact.js"></script>
+</body>
+</html>

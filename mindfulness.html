@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mindfulness</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="icon" type="image/x-icon" href="/assets/images/favicon.ico">
+</head>
+<body>
+    <!-- Header with Navigation -->
+    <header>
+        <nav>
+            <ul id="nav-list">
+                <li>
+                    <a href="index.html" id="logo-text">GreenBite</a> <!-- Text-based Logo -->
+                </li>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="recipes.html">Healthy Recipes</a></li>
+                <li><a href="calculator.html">Calorie Calculator</a></li>
+                <li><a href="workout.html">Workout Generator</a></li>
+                <li><a href="mindfulness.html">Mindfulness</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <!-- Hamburger Menu Icon -->
+            <div id="hamburger-icon" onclick="toggleMenu()" style="color: black;">
+                &#9776; <!-- Three horizontal lines (hamburger) -->
+            </div>
+        </nav>
+    </header>
+
+    <section id="mindfulness">
+        <h2>Automated Breathing Exercise</h2>
+        
+        <!-- Breathing Animation -->
+        <div id="breathing-animation">
+            <p id="breath-in-out">Inhale...</p>
+            <div id="breath-circle"></div>
+        </div>
+
+        <!-- Timer and Ambient Sounds -->
+        <div id="controls">
+            <label for="session-time">Session Time (Minutes):</label>
+            <input type="number" id="session-time" value="10" min="1" required> 
+            <button id="start-stop-btn" onclick="startPomodoro()">Start Pomodoro Timer</button>
+        </div>
+
+        <div id="timer">10:00</div>
+
+        <!-- Ambient Sound Options -->
+        <div id="sound-options">
+            <button onclick="toggleSound('rain')">Rain</button>
+            <button onclick="toggleSound('ocean')">Ocean</button>
+            <button onclick="toggleSound('forest')">Forest</button>
+        </div>
+
+        <p>Play Ambient Sounds to let go of your stress.</p>
+    </section>
+
+    <footer>
+        <p>Subscribe to our Newsletter</p>
+        <form id="subscribe-form">
+            <input type="email" id="email" placeholder="Enter your email" required>
+            <button type="submit">Subscribe</button>
+        </form>
+    </footer>
+
+    <script src="/scripts/mindfulness.js"></script>
+</body>
+</html>
